@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A premium AI-powered SSRF attack detection tool for secure web applications.">
+    <title>Defend | AI-Powered SSRF Detection</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="blob-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <div class="logo">
+                <i data-lucide="shield-check"></i>
+                <span>DEFEND<b>.AI</b></span>
+            </div>
+            <h1>SSRF Detection Engine</h1>
+            <p class="subtitle">Secure your server-side requests with advanced pattern recognition and AI-driven
+                analysis.</p>
+        </header>
+
+        <section class="tool-card">
+            <div class="input-wrapper">
+                <i data-lucide="globe" class="field-icon"></i>
+                <input type="text" id="urlInput" placeholder="Enter target URL (e.g., https://example.com)"
+                    autocomplete="off">
+            </div>
+            <button onclick="checkURL()" class="btn-main">
+                <span>Analyze Request</span>
+                <i data-lucide="zap"></i>
+            </button>
+
+            <div id="loader" class="loader hidden">
+                <div class="spinner"></div>
+                <span>Scanning patterns...</span>
+            </div>
+
+            <div id="resultContainer" class="result-container hidden">
+                <div class="result-header">
+                    <i id="resultIcon" data-lucide=""></i>
+                    <h3 id="resultTitle">Analysis Result</h3>
+                </div>
+                <div id="resultDescription" class="result-desc"></div>
+
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <span class="label">Risk Level</span>
+                        <span id="riskLevel" class="value">Low</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">Confidence</span>
+                        <span id="confidence" class="value">98.4%</span>
+                    </div>
+                </div>
+
+                <div id="debugPanel" class="debug-panel hidden">
+                    <hr>
+                    <span class="label">Internal Metrics</span>
+                    <ul id="debugList" class="debug-list"></ul>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Defend Security Systems &bull; Built for Hackers, By Hackers</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
